@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting to Application - DV Lottery Assistance</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a2e0e6ad4d.js" crossorigin="anonymous"></script>
+    <style>
+        :root {
+            --primary-color: #28a745;
+            --primary-dark: #218838;
+            --light-bg: #f6f8fa;
+            --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            --border-radius: 8px;
+        }
+
+        body {
+            background: var(--light-bg);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-card {
+            border: none;
+            border-radius: var(--border-radius);
+            box-shadow: var(--card-shadow);
+            background: #fff;
+            margin-bottom: 1.5rem;
+        }
+
+        .nav-brand {
+            font-weight: 700;
+            font-size: 1.4rem;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .redirect-container {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 3rem 0;
+        }
+
+        .redirect-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 3rem;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            border: 1px solid rgba(40, 167, 69, 0.2);
+            text-align: center;
+        }
+
+        .spinner {
+            width: 4rem;
+            height: 4rem;
+            margin: 0 auto 2rem;
+            color: var(--primary-color);
+        }
+
+        .countdown {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin: 1rem 0;
+        }
+
+        .btn-primary-custom {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            border: none;
+            border-radius: 6px;
+            padding: 0.75rem 2rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary-custom:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+        }
+
+        .amharic-label {
+            font-size: 0.9rem;
+            color: #6c757d;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .disclaimer-box {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 6px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));">
+        <div class="container">
+            <a class="navbar-brand nav-brand" href="#">
+                <i class="fas fa-passport me-2"></i>DV Lottery Assistance
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Application Portal</h1>
+            <p class="lead mb-4">Redirecting to our secure application form</p>
+            <p class="mb-4 opacity-90">ወደ ደህንነታችን የተጠበቀ ማመልከቻ ቅጽ እየተዛወርን ነው</p>
+        </div>
+    </section>
+
+    <!-- Redirect Content -->
+    <main class="redirect-container">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="redirect-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-paper-plane"></i>
+                        </div>
+                        
+                        <h2 class="mb-3">Preparing Your Application</h2>
+                        <p class="lead mb-4">You're being redirected to our Google Form to begin your DV Lottery application process.</p>
+                        <p class="amharic-label">የDV ሎተሪ ማመልከቻ ሂደትዎን ለመጀመር ወደ የGoogle ቅጻችን እየተዛወርን ነው።</p>
+
+                        <div class="spinner-border" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+
+                        <div class="countdown" id="countdown">
+                            Redirecting in 5 seconds...
+                        </div>
+
+                        <div class="disclaimer-box text-start">
+                            <h5 class="text-warning"><i class="fas fa-exclamation-triangle me-2"></i>Important Information</h5>
+                            <p class="mb-2"><strong>Service Fee:</strong> We charge a service fee for handling the application process and international payment.</p>
+                            <p class="amharic-label mb-0"><strong>የአገልግሎት ክፍያ:</strong> ማመልከቻ ሂደቱን እና ዓለም አቀፍ ክፍያን ለማስተዳደር የአገልግሎት ክፍያ እንሰበስባለን።</p>
+                        </div>
+
+                        <div class="mt-4">
+                            <a href="#" id="manualRedirect" class="btn btn-primary-custom btn-lg me-3">
+                                <i class="fas fa-rocket me-2"></i>Go Now
+                            </a>
+                            <a href="#" id="cancelRedirect" class="btn btn-outline-secondary btn-lg">
+                                <i class="fas fa-times me-2"></i>Cancel
+                            </a>
+                        </div>
+
+                        <div class="mt-4">
+                            <p class="text-muted small">
+                                <i class="fas fa-shield-alt me-1"></i>
+                                Secure Connection • Privacy Protected
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center py-4 mt-5" style="background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)); color: white;">
+        <div class="container">
+            <p class="mb-0 opacity-90 small">
+                <i class="fas fa-shield-alt me-1"></i> 
+                This is a private paid service to assist with DV lottery applications.
+            </p>
+            <p class="mt-2 small opacity-90">
+                We are not affiliated with the U.S. Government. The official DV entry may require a $1 payment which we process on your behalf.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Replace this URL with your actual Google Form URL
+        const googleFormUrl = 'https://docs.google.com/forms/d/e/YOUR_FORM_ID_HERE/viewform';
+        
+        let countdown = 5;
+        const countdownElement = document.getElementById('countdown');
+        const manualRedirect = document.getElementById('manualRedirect');
+        const cancelRedirect = document.getElementById('cancelRedirect');
+        
+        // Update countdown
+        const countdownInterval = setInterval(() => {
+            countdown--;
+            countdownElement.textContent = `Redirecting in ${countdown} seconds...`;
+            
+            if (countdown <= 0) {
+                clearInterval(countdownInterval);
+                window.location.href = googleFormUrl;
+            }
+        }, 1000);
+        
+        // Manual redirect
+        manualRedirect.href = googleFormUrl;
+        manualRedirect.addEventListener('click', (e) => {
+            e.preventDefault();
+            clearInterval(countdownInterval);
+            window.location.href = googleFormUrl;
+        });
+        
+        // Cancel redirect (goes back in history)
+        cancelRedirect.addEventListener('click', (e) => {
+            e.preventDefault();
+            clearInterval(countdownInterval);
+            history.back();
+        });
+    </script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
